@@ -56,7 +56,7 @@ describe("a token file is refused when", () => {
   });
 
   it("the palette holds one colour under two names", () => {
-    expect(broken((t) => (t.palette["grey-50"] = "#ffffff")).join()).toMatch(/same colour as palette\.white/);
+    expect(broken((t) => (t.palette["grey-50"] = t.palette.white)).join()).toMatch(/same colour as palette\.white/);
   });
 
   it("the palette holds a colour nothing reads", () => {
@@ -68,8 +68,9 @@ describe("a token file is refused when", () => {
   });
 
   it("an ink is too faint on a surface it says it may sit on", () => {
-    expect(broken((t) => (t.color["ink-quiet"].light = "grey-200")).join()).toMatch(
-      /ink-quiet on page \(light\) is 1\.\d+:1; AA needs 4\.5:1/,
+    // Whatever the brand's values are, an ink the same colour as its surface is 1:1.
+    expect(broken((t) => (t.color["ink-quiet"].light = t.color.page.light)).join()).toMatch(
+      /ink-quiet on page \(light\) is 1\.00:1; AA needs 4\.5:1/,
     );
   });
 

@@ -13,7 +13,7 @@ export type LinkComponent = ComponentType<LinkProps> | "a";
 const LinkContext = createContext<LinkComponent>("a");
 
 export function LinkSlot({ link, children }: { link: LinkComponent; children: ReactNode }) {
-  return <LinkContext value={link}>{children}</LinkContext>;
+  return <LinkContext.Provider value={link}>{children}</LinkContext.Provider>;
 }
 
 export function useLink(): LinkComponent {
