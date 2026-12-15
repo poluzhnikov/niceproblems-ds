@@ -1,0 +1,132 @@
+/* GENERATED from tokens/tokens.ts by `npm run tokens`. Do not edit: change the tokens. */
+
+@theme static {
+  /* Every Tailwind default is removed: a class exists only if a token below backs it. */
+  --*: initial;
+
+  /* Structural: handed back on purpose. */
+  --spacing-0: 0px;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+
+  /* Colour: the light map. The dark map follows the theme block. */
+  --color-page: #ffffff;
+  --color-panel: #f5f5f5;
+  --color-ink: #000000;
+  --color-ink-quiet: #6b6b6b;
+  --color-line: #d9d9d9;
+  --color-accent: #1d4ed8;
+  --color-on-accent: #ffffff;
+  --color-danger: #b42318;
+  --color-focus: #1d4ed8;
+  --color-scrim: #00000066;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+  --text-title: 24px;
+  --text-title--line-height: 32px;
+  --text-title--font-weight: 600;
+  --text-title--letter-spacing: -0.01em;
+  --text-body: 16px;
+  --text-body--line-height: 24px;
+  --text-body--font-weight: 400;
+  --text-body--letter-spacing: 0;
+  --text-label: 16px;
+  --text-label--line-height: 24px;
+  --text-label--font-weight: 600;
+  --text-label--letter-spacing: 0;
+  --text-caption: 14px;
+  --text-caption--line-height: 20px;
+  --text-caption--font-weight: 400;
+  --text-caption--letter-spacing: 0;
+
+  /* Spacing is two axes; sizes are a third family. The prefix says which. */
+  --spacing-block-page: 64px;
+  --spacing-block-section: 32px;
+  --spacing-block-group: 16px;
+  --spacing-block-tight: 8px;
+  --spacing-inline-margin: 24px;
+  --spacing-inline-gutter: 16px;
+  --spacing-inline-tight: 8px;
+  --spacing-size-control: 48px;
+  --spacing-size-panel: 400px;
+  --spacing-size-measure: 640px;
+
+  --radius-control: 4px;
+  --line-hair: 1px;
+  --line-ring: 2px;
+  --aspect-landscape: 3 / 2;
+  --aspect-portrait: 4 / 5;
+  --aspect-square: 1 / 1;
+  --breakpoint-wide: 768px;
+  --transition-duration-feedback: 150ms;
+  --transition-duration-move: 250ms;
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-page: #161616;
+      --color-panel: #262626;
+      --color-ink: #ffffff;
+      --color-ink-quiet: #d9d9d9;
+      --color-line: #6b6b6b;
+      --color-accent: #93b4ff;
+      --color-on-accent: #161616;
+      --color-danger: #ffa198;
+      --color-focus: #93b4ff;
+      --color-scrim: #00000099;
+    }
+  }
+
+  /* A region may ask for one map whatever the device prefers. */
+  [data-theme="light"] {
+    --color-page: #ffffff;
+    --color-panel: #f5f5f5;
+    --color-ink: #000000;
+    --color-ink-quiet: #6b6b6b;
+    --color-line: #d9d9d9;
+    --color-accent: #1d4ed8;
+    --color-on-accent: #ffffff;
+    --color-danger: #b42318;
+    --color-focus: #1d4ed8;
+    --color-scrim: #00000066;
+  }
+  [data-theme="dark"] {
+    --color-page: #161616;
+    --color-panel: #262626;
+    --color-ink: #ffffff;
+    --color-ink-quiet: #d9d9d9;
+    --color-line: #6b6b6b;
+    --color-accent: #93b4ff;
+    --color-on-accent: #161616;
+    --color-danger: #ffa198;
+    --color-focus: #93b4ff;
+    --color-scrim: #00000099;
+  }
+}
+
+@layer base {
+  html,
+  [data-theme] {
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    outline: var(--line-ring) solid var(--color-focus);
+    outline-offset: var(--line-ring);
+  }
+}
+
+@utility border-hair {
+  border-style: solid;
+  border-width: var(--line-hair);
+}
+
+@utility border-ring {
+  border-style: solid;
+  border-width: var(--line-ring);
+}
