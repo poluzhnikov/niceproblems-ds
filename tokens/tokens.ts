@@ -41,7 +41,11 @@ export const tokens = {
       dark: "grey-200",
       on: ["page", "panel"],
     },
-    line: { job: "The hairline between two things when space alone is not enough.", light: "grey-200", dark: "grey-500" },
+    line: {
+      job: "The hairline between two things when space alone is not enough.",
+      light: "grey-200",
+      dark: "grey-500",
+    },
     accent: { job: "The one action a view most wants taken.", light: "blue-600", dark: "blue-300" },
     "on-accent": {
       job: "Text and icons drawn on the accent fill.",
@@ -67,9 +71,27 @@ export const tokens = {
   },
 
   text: {
-    title: { job: "The name of a page or a layer.", size: "24px", lineHeight: "32px", weight: 600, tracking: "-0.01em" },
-    body: { job: "Everything a person reads in running text.", size: "16px", lineHeight: "24px", weight: 400, tracking: "0" },
-    label: { job: "The words on a control or above a field.", size: "16px", lineHeight: "24px", weight: 600, tracking: "0" },
+    title: {
+      job: "The name of a page or a layer.",
+      size: "24px",
+      lineHeight: "32px",
+      weight: 600,
+      tracking: "-0.01em",
+    },
+    body: {
+      job: "Everything a person reads in running text.",
+      size: "16px",
+      lineHeight: "24px",
+      weight: 400,
+      tracking: "0",
+    },
+    label: {
+      job: "The words on a control or above a field.",
+      size: "16px",
+      lineHeight: "24px",
+      weight: 600,
+      tracking: "0",
+    },
     caption: { job: "A hint or an error under a field.", size: "14px", lineHeight: "20px", weight: 400, tracking: "0" },
   },
 
@@ -91,6 +113,7 @@ export const tokens = {
     control: { job: "The height of anything a person presses or types into.", value: "48px" },
     panel: { job: "The width of a layer that slides over the page.", value: "400px" },
     measure: { job: "The longest a line of running text may be.", value: "640px" },
+    page: { job: "The widest a page of content may grow.", value: "1120px" },
   },
 
   radius: {

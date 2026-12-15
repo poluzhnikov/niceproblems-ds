@@ -124,3 +124,9 @@ export function pairings(t: Tokens = registry) {
     ),
   );
 }
+
+/** The value a colour resolves to in one theme, for the showcase. Pages never read the palette. */
+export function colorValue(name: string, theme: Theme, t: Tokens = registry): string {
+  const color = t.color[name];
+  return (color && t.palette[color[theme]]) ?? "";
+}

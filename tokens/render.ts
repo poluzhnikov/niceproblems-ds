@@ -110,9 +110,7 @@ export function renderJson(t: Tokens): string {
   });
   const dim = (value: string, unit: "px" | "ms" = "px") => ({ value: parseFloat(value), unit });
   const group = <T extends { job: string }>(entries: Record<string, T>, $type: string, value: (x: T) => unknown) =>
-    Object.fromEntries(
-      Object.entries(entries).map(([n, x]) => [n, { $type, $value: value(x), $description: x.job }]),
-    );
+    Object.fromEntries(Object.entries(entries).map(([n, x]) => [n, { $type, $value: value(x), $description: x.job }]));
 
   const out = {
     $description: BANNER,

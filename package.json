@@ -27,5 +27,21 @@
     "typescript": "~6.0",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
+  },
+  "description": "A small running reference for a token-based design system. Not a package: study it, then build your own.",
+  "scripts": {
+    "tokens": "tsx tokens/generate.ts",
+    "predev": "npm run tokens",
+    "dev": "next dev",
+    "prebuild": "npm run tokens",
+    "build": "next build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "drift": "tsx checks/drift.ts",
+    "allow": "tsx checks/allow.ts",
+    "check": "npm run format:check && npm run drift && npm run typecheck && npm run lint && npm run allow && npm run test"
   }
 }

@@ -9,9 +9,7 @@
 import { z } from "zod";
 
 /** A name says what a thing is for, in kebab case: `section`, `ink-quiet`. Never a hue or a size. */
-const name = z
-  .string()
-  .regex(/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/, "a name is kebab-case, e.g. ink-quiet");
+const name = z.string().regex(/^[a-z][a-z0-9]*(-[a-z0-9]+)*$/, "a name is kebab-case, e.g. ink-quiet");
 
 /** One sentence saying what the token is for. It is the documentation and the showcase text. */
 const job = z
@@ -19,9 +17,7 @@ const job = z
   .refine((s) => s.trim().split(/\s+/).length >= 4, "a job is a sentence of at least four words")
   .refine((s) => /[.]$/.test(s.trim()), "a job ends with a full stop");
 
-const hex = z
-  .string()
-  .regex(/^#([0-9a-f]{6}|[0-9a-f]{8})$/, "a palette colour is lowercase #rrggbb or #rrggbbaa");
+const hex = z.string().regex(/^#([0-9a-f]{6}|[0-9a-f]{8})$/, "a palette colour is lowercase #rrggbb or #rrggbbaa");
 
 const px = z.string().regex(/^(0|[0-9]+(\.[0-9]+)?)px$/, "a length is written in px, e.g. 16px");
 const ms = z.string().regex(/^[0-9]+ms$/, "a duration is written in ms, e.g. 150ms");
