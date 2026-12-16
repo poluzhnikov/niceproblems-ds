@@ -26,15 +26,18 @@ Node 22.
    `components/registry.ts`. A page cannot draw its own button, heading, input or layer.
 5. **Components are locked.** No `className`, no `style`. A new look is a new variant, on purpose.
 6. **Behaviour is borrowed, the name is ours.** Focus, Escape, scroll lock and inert pages are hard
-   to get right by hand. A library does them, inside one file, behind our own component.
+   to get right by hand. [Base UI](https://base-ui.com) does them here, inside one file, behind our own
+   component. [Radix](https://www.radix-ui.com) fits in the same place: a swap
+   changes that one component, the dependency and the import rule, and no page notices. Neither brings any
+   styling; every look comes from the tokens.
 
 ## The layers
 
-| Layer      | Where         | What it may use                      |
-| ---------- | ------------- | ------------------------------------ |
-| Tokens     | `tokens/`     | raw values                           |
-| Components | `components/` | token classes, the behaviour library |
-| Pages      | `app/`        | components, token classes for layout |
+| Layer      | Where         | What it may use                                |
+| ---------- | ------------- | ---------------------------------------------- |
+| Tokens     | `tokens/`     | raw values                                     |
+| Components | `components/` | token classes, the behaviour library (Base UI) |
+| Pages      | `app/`        | components, token classes for layout           |
 
 Each layer reads only the one above it. The palette never leaves `tokens/`. The behaviour library
 never leaves `components/`.
@@ -70,7 +73,7 @@ Each is here to teach one thing.
 | `Button`  | A locked component with a closed set of variants                                  |
 | `Field`   | One component owns the label, the hint and the error around an input              |
 | `Picture` | A token chooses the ratio; the call site never writes a number                    |
-| `Drawer`  | A library does the behaviour, hidden behind our own name                          |
+| `Drawer`  | Base UI does the behaviour, hidden behind our own name                            |
 
 ## Changing something
 
