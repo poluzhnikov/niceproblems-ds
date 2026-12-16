@@ -6,6 +6,8 @@ It is not a package and not a starter kit. Nobody installs it and nothing depend
 run it, break it, then build your own system in your own repo, in your own style. It exists so
 that a new project has something concrete to be measured against.
 
+See it running: https://niceproblems-ds.poluzhnikov-vitali.workers.dev
+
 ```sh
 npm install
 npm run dev      # the showcase, at http://localhost:3000
@@ -108,3 +110,7 @@ None is needed to show the approach, and each is easier to add than to remove.
   through another tool yet.
 
 `LEDGER.md` lists where this repo stands on each of the 32 points I hold a design system to.
+
+## Licence
+
+MIT. Take what is useful.

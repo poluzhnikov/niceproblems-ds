@@ -82,7 +82,7 @@ const FRAMEWORK = {
 };
 
 export default tseslint.config(
-  { ignores: [".next/", "node_modules/", "next-env.d.ts", "app/tokens.generated.css"] },
+  { ignores: [".next/", "out/", "node_modules/", "next-env.d.ts", "app/tokens.generated.css"] },
   ...tseslint.configs.recommended,
   {
     files: ["**/*.{ts,tsx}"],

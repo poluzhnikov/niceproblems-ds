@@ -1,0 +1,8 @@
+{
+  // The showcase online: plain files, no server. The account comes from CLOUDFLARE_ACCOUNT_ID.
+  "name": "niceproblems-ds",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./out", "not_found_handling": "404-page" },
+  "workers_dev": true,
+  "preview_urls": false,
+}

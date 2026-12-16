@@ -2,6 +2,7 @@
   "name": "niceproblems-ds",
   "version": "0.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -35,6 +36,7 @@
     "dev": "next dev",
     "prebuild": "npm run tokens",
     "build": "next build",
+    "deploy": "npm run check && npm run build && npx wrangler@4 deploy",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",
