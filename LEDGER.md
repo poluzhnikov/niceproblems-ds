@@ -1,7 +1,6 @@
 # Ledger
 
-Where this repo stands on each of the 32 points of the design foundation (`niceproblems-design`,
-`rules/system.md`). A project that starts from this reference copies the list and fills in its
+Where this repo stands on each of the 32 points I hold a design system to. A project that starts from this reference copies the list and fills in its
 own. **held** means a gate or the structure keeps it. **open** means it is not here yet.
 **exception** means it is broken on purpose, with the reason.
 

@@ -104,4 +104,4 @@ None is needed to show the approach, and each is easier to add than to remove.
 - **The standard JSON** follows the W3C Design Tokens format (2025.10) as read, and has not been run
   through another tool yet.
 
-`LEDGER.md` lists where this repo stands on each of the 32 points of the design foundation.
+`LEDGER.md` lists where this repo stands on each of the 32 points I hold a design system to.
